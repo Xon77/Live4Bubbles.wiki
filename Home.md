@@ -32,16 +32,16 @@
 - 4 ->
 (whenmod 16 (fmap (fromIntegral . round) (range 16 1 (select t fxt))) sfxx)
 
-- 5 ->
+- 5 -> (whenT1Inf tpat f pat = innerJoin $ fmap (\t -> whenT ((< t) . (flip Data.Fixed.mod' 1)) f pat) tpat) ->
 whenT1Inf (realToFrac <$> (sel t fxt)) (sfxx) 
 
-- 6 ->
+- 6 -> (whenT2Inf tpat f pat = innerJoin $ fmap (\t -> whenT ((< t) . (flip Data.Fixed.mod' 2)) f pat) tpat)  ->
 whenT2Inf (realToFrac <$> (sel t fxt)) (sfxx) 
 
-- 7 ->
+- 7 -> (whenT1Sup tpat f pat = innerJoin $ fmap (\t -> whenT ((> t) . (flip Data.Fixed.mod' 1)) f pat) tpat) ->
 whenT1Sup (realToFrac <$> (sel t fxt)) (sfxx) 
 
-- 8 ->
+- 8 -> (whenT2Sup tpat f pat = innerJoin $ fmap (\t -> whenT ((> t) . (flip Data.Fixed.mod' 2)) f pat) tpat)
 whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx) 
 
 - **9 -> Sometimes X in Cycle**
