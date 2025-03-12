@@ -203,4 +203,16 @@ off "<0.33 0.25 0.66 0.5>" (# sfx)
 - 20
 -> juxBy 0.25 (rev . (# sfx)) 
 
+### What ? (X choices)
+
+### How much ? (the quantity of the effect)
+
 ## - Function on the pattern (blue) (2 combinations)
+
+### When ? (40 choices)
+
+### How ? (20 choices)
+
+### What ? (X choices)
+
+### How much ? (the quantity of the effect)
