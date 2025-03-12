@@ -141,7 +141,7 @@ whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx)** -> (whenT2Sup tpat f pat = inner
 
 - 0 -> Effect alone
 
-- 1 -> superposition original and effect
+- 1 -> superposition (original sound with its effect)
 -> The superimpose plays a modified version of a pattern 'on top of' the original pattern, resulting in the modified and original version of the patterns being played at the same time. Implemented with sfux.
 -> superimpose (# sfx)
 
