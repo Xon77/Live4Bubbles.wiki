@@ -20,29 +20,29 @@
 
 - 0 -> No Effect
 
-- 1 -> Every X Cycle (0.9 for at every cycle)
+- **1 -> Every X Cycle (0.9 for at every cycle)**
 -> (every (fmap round (range 10 0 (select t fxt))) (sfxx))
 
 - 2 -> works, but apparently no effect if 0, needs to be 0.05 in the input, even if the scale begins with 1. -> (e. g. whenmod 8 4 - every other block of four loops - Transformation tous les 8 cycles, à chaque bloc de 4)
 (whenmod 4 (fmap (fromIntegral . round) (range 4 1 (select t fxt))) sfxx)
                 
-- 3 ->
-(whenmod 8 (fmap (fromIntegral . round) (range 8 1 (select t fxt))) sfxx)
+- **3 ->
+(whenmod 8 (fmap (fromIntegral . round) (range 8 1 (select t fxt))) sfxx)**
                 
 - 4 ->
 (whenmod 16 (fmap (fromIntegral . round) (range 16 1 (select t fxt))) sfxx)
 
-- 5 -> (whenT1Inf tpat f pat = innerJoin $ fmap (\t -> whenT ((< t) . (flip Data.Fixed.mod' 1)) f pat) tpat) ->
-whenT1Inf (realToFrac <$> (sel t fxt)) (sfxx) 
+- **5 ->
+whenT1Inf (realToFrac <$> (sel t fxt)) (sfxx)** -> (whenT1Inf tpat f pat = innerJoin $ fmap (\t -> whenT ((< t) . (flip Data.Fixed.mod' 1)) f pat) tpat)
 
-- 6 -> (whenT2Inf tpat f pat = innerJoin $ fmap (\t -> whenT ((< t) . (flip Data.Fixed.mod' 2)) f pat) tpat)  ->
-whenT2Inf (realToFrac <$> (sel t fxt)) (sfxx) 
+- **6 ->
+whenT2Inf (realToFrac <$> (sel t fxt)) (sfxx)** -> (whenT2Inf tpat f pat = innerJoin $ fmap (\t -> whenT ((< t) . (flip Data.Fixed.mod' 2)) f pat) tpat)
 
-- 7 -> (whenT1Sup tpat f pat = innerJoin $ fmap (\t -> whenT ((> t) . (flip Data.Fixed.mod' 1)) f pat) tpat) ->
-whenT1Sup (realToFrac <$> (sel t fxt)) (sfxx) 
+- **7 ->
+whenT1Sup (realToFrac <$> (sel t fxt)) (sfxx)** -> (whenT1Sup tpat f pat = innerJoin $ fmap (\t -> whenT ((> t) . (flip Data.Fixed.mod' 1)) f pat) tpat)
 
-- 8 -> (whenT2Sup tpat f pat = innerJoin $ fmap (\t -> whenT ((> t) . (flip Data.Fixed.mod' 2)) f pat) tpat)
-whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx) 
+- **8 ->
+whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx)** -> (whenT2Sup tpat f pat = innerJoin $ fmap (\t -> whenT ((> t) . (flip Data.Fixed.mod' 2)) f pat) tpat)
 
 - **9 -> Sometimes X in Cycle**
 -> (sometimesBy (select t fxt) (sfxx))
