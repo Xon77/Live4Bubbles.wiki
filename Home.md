@@ -137,4 +137,6 @@ whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx)
 - 39
 -> chunk' (irand 64) (sfxx)
 
+### How ? (20 choices)
+
 ## - Function on the pattern (blue) (2 combinations)
