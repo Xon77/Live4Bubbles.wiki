@@ -77,32 +77,32 @@ whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx)
 - 19
 -> (inside (wchoose [(2,0.5),(8,0.25),(32,0.25)]) (sfxx)) -- TO DO
 
-- 20
--> toWithin (realToFrac <$> max 0.01 (sel t fxt)) (sfxx)
+- **20
+-> toWithin (realToFrac <$> max 0.01 (sel t fxt)) (sfxx)**
   
 - 21
 -> toWithin "<0 0.25 0.5 0.75 1 1 1>" (sfxx)
 
-- 22
--> toWithin (slow 16 saw + 0.1) (sfxx)
+- **22
+-> toWithin (slow 16 saw + 0.1) (sfxx)**
 
-- 23
--> toWithin (slow 32 saw + 0.1) (sfxx)
+- **23
+-> toWithin (slow 32 saw + 0.1) (sfxx)**
                 
 - 24
 -> toWithin rand (sfxx)
                 
-- 25
--> fromWithin (realToFrac <$> max 0.01 (sel t fxt)) (sfxx)
+- **25
+-> fromWithin (realToFrac <$> max 0.01 (sel t fxt)) (sfxx)**
                 
 - 26
 -> fromWithin "<0 0.25 0.5 0.75 0.5 0.25 0>" (sfxx)
                 
-- 27
--> fromWithin (slow 16 saw + 0.1) (sfxx)
+- **27
+-> fromWithin (slow 16 saw + 0.1) (sfxx)**
                 
-- 28
--> fromWithin (slow 32 saw + 0.1) (sfxx)
+- **28
+-> fromWithin (slow 32 saw + 0.1) (sfxx)**
                 
 - 29
 -> fromWithin rand (sfxx)
