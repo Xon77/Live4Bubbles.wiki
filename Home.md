@@ -179,7 +179,7 @@ off "<0.25 0.75 0.5 0.125>" (# sfx)
 - 12 -> superposition with offset
 off "<0.33 0.25 0.66 0.5>" (# sfx) 
 
-- 13
+- 13 -> jux creates strange stereo effects, by applying a function to a pattern, but only in the right-hand channel.
 -> jux (# sfx) 
 
 - 14
@@ -194,7 +194,7 @@ off "<0.33 0.25 0.66 0.5>" (# sfx)
 - 17
 ->. jux (rev . (# sfx))
             
-- 18 
+- 18 -> For example, the following reverses the pattern on the righthand side.
 -> juxBy 0.75 (rev . (# sfx))
 
 - 19
