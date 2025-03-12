@@ -221,5 +221,6 @@ off "<0.33 0.25 0.66 0.5>" (# sfx)
 -> degradeBy (realToFrac <$> sel t fuv)
 
 - 2 -> _trunc_ truncates a pattern so that only a fraction of the pattern is played.
+-> trunc (max 0.005 (sel t fuv))
 
 ### How much ? (the quantity of the effect)
