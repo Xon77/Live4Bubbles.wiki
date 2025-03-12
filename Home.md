@@ -111,10 +111,10 @@ fromWithin rand (sfxx)
 - 30 -> The chunk divides a pattern into a given number of parts, then cycles through those parts in turn, applying the given function to each part in turn (one part per cycle).
 chunk 4 (sfxx) 
 
--- 31
+- 31
 chunk 8 (sfxx) 
 
--- 32
+- 32
 chunk 16 (sfxx) 
 
 - 33
