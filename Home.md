@@ -78,7 +78,7 @@ whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx)** -> (whenT2Sup tpat f pat = inner
 -> (inside (wchoose [(2,0.5),(8,0.25),(32,0.25)]) (sfxx)) -- TO DO
 
 - **20
--> toWithin (realToFrac <$> max 0.01 (sel t fxt)) (sfxx)**
+-> toWithin (realToFrac <$> max 0.01 (sel t fxt)) (sfxx)** -> toWithin tpat f pat = innerJoin $ fmap (\t -> within (0, t) f pat) tpat
   
 - 21
 -> toWithin "<0 0.25 0.5 0.75 1 1 1>" (sfxx)
@@ -93,7 +93,7 @@ whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx)** -> (whenT2Sup tpat f pat = inner
 -> toWithin rand (sfxx)
                 
 - **25
--> fromWithin (realToFrac <$> max 0.01 (sel t fxt)) (sfxx)**
+-> fromWithin (realToFrac <$> max 0.01 (sel t fxt)) (sfxx)** -> fromWithin tpat f pat = innerJoin $ fmap (\t -> within (t, 1) f pat) tpat
                 
 - 26
 -> fromWithin "<0 0.25 0.5 0.75 0.5 0.25 0>" (sfxx)
