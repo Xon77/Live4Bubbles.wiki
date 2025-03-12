@@ -23,7 +23,7 @@
 - 1 -> Every X Cycle (0.9 for at every cycle)
 -> (every (fmap round (range 10 0 (select t fxt))) (sfxx))
 
-- 2  ->works, but apparently no effect if 0, needs to be 0.05 in the input, even if the scale begins with 1. -> (e. g. whenmod 8 4 - every other block of four loops - Transformation tous les 8 cycles, à chaque bloc de 4)
+- 2 -> works, but apparently no effect if 0, needs to be 0.05 in the input, even if the scale begins with 1. -> (e. g. whenmod 8 4 - every other block of four loops - Transformation tous les 8 cycles, à chaque bloc de 4)
 (whenmod 4 (fmap (fromIntegral . round) (range 4 1 (select t fxt))) sfxx)
                 
 - 3 ->
@@ -44,10 +44,10 @@ whenT1Sup (realToFrac <$> (sel t fxt)) (sfxx)
 - 8 ->
 whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx) 
 
-- 9 -> Sometimes X in Cycle
+- **9 -> Sometimes X in Cycle**
 -> (sometimesBy (select t fxt) (sfxx))
                 
-- 10 Sometimes X at each Cycle
+- **10 -> Sometimes X at each Cycle**
 -> (someCyclesBy (select t fxt) (sfxx))
                 
 - 11 -> inside : carries out an peration 'inside' a cycle. What this function is really doing is 'slowing down' the pattern by a given 12 factor, applying the given function to it, and then 'speeding it up' by the same factor. 'inside 2 rev' is like : 'fast 2 $ rev $ slow 2', so the 1st half of a cycle is reversed.
