@@ -139,4 +139,68 @@ whenT2Sup (realToFrac <$> (sel t fxt)) (sfxx)
 
 ### How ? (20 choices)
 
+- 0 -> Effect alone
+
+- 1 -> superposition original and effect
+-> The superimpose plays a modified version of a pattern 'on top of' the original pattern, resulting in the modified and original version of the patterns being played at the same time. Implemented with sfux.
+-> superimpose (# sfx)
+
+- 2 -> superposition with offset 
+-> off is similar to superimpose, in that it applies a function to a pattern, and layers up the results on top of the original pattern. The difference is that off takes an extra pattern being a time (in cycles) to shift the transformed version of the pattern by.
+-> off 0.125 (# sfx)
+
+- 3 -> superposition with offset
+-> off 0.25 (# sfx)
+
+- 4 -> superposition with offset
+-> off 0.33 (# sfx)
+
+- 5 -> superposition with offset at half of a cycle
+-> off 0.5 (# sfx)
+
+- 6 -> superposition with offset
+-> off 0.75 (# sfx)
+
+- 7 -> superposition with offset at the next cycle
+off 1 (# sfx)
+
+- 8 -> superposition with offset at 2 cycles
+off 2 (# sfx)
+
+- 9 -> superposition with offset
+off 4 (# sfx)
+
+- 10 -> superposition with offset
+off "<0.125 0.25 0.5 1>" (# sfx) 
+
+- 11 -> superposition with offset
+off "<0.25 0.75 0.5 0.125>" (# sfx) 
+
+- 12 -> superposition with offset
+off "<0.33 0.25 0.66 0.5>" (# sfx) 
+
+- 13
+-> jux (# sfx) 
+
+- 14
+-> juxBy 0.75 (# sfx)
+
+- 15
+-> juxBy 0.5 (# sfx) 
+
+- 16
+-> juxBy 0.25 (# sfx)
+
+- 17
+->. jux (rev . (# sfx))
+            
+-18 
+-> juxBy 0.75 (rev . (# sfx))
+
+- 19
+-> juxBy 0.5 (rev . (# sfx))
+
+- 20
+-> juxBy 0.25 (rev . (# sfx)) 
+
 ## - Function on the pattern (blue) (2 combinations)
