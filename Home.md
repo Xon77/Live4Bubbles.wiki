@@ -215,8 +215,6 @@ off "<0.33 0.25 0.66 0.5>" (# sfx)
 
 ### What ? (X choices)
 
-- 0 -> _degrade_ randomly removes events from a pattern, 50% of the time.
-
 - 1 -> _degradeBy_ allows you to control the percentage of events that are removed. 
 -> degradeBy (realToFrac <$> sel t fuv)
 
