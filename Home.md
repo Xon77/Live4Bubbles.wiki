@@ -207,7 +207,7 @@ off "<0.33 0.25 0.66 0.5>" (# sfx)
 
 ### How much ? (the quantity of the effect)
 
-## - Function on the pattern (blue) (2 combinations)
+## - Functions on the pattern (blue) (2 combinations)
 
 ### When ? (40 choices)
 
