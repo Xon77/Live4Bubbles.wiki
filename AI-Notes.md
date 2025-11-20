@@ -1,17 +1,38 @@
-# Notes on AI in the Development of Live 4 Bubbles
+# Notes on AI in the Development of Live 4 Bubbles and Fizzy Hydra
 
 ## Overview
 
-The development of **Live 4 Bubbles** (and its companion tool **Fizzy Hydra**) has been significantly enhanced through the use of **AI-assisted coding**, also known as "vibe coding". This page documents the approach, tools, and philosophy behind using AI in this project.
+Contrary to **Fizzy Hydra**, which was developed with significant AI assistance through "vibe coding", **Live 4 Bubbles** has made very minimal use of AI in its development. This page documents the actual role of AI in both projects and clarifies the extent of its usage.
 
-## Philosophy: AI as an Upstream Assistant
+## Actual Usage of AI in Live 4 Bubbles
 
-A core principle in this project is that **AI is used upstream in the development process, never in real-time performance**. This distinction is crucial:
+**Live 4 Bubbles** development has been **primarily manual**, with minimal AI assistance:
 
-- **Upstream**: AI helps write, optimize, and improve the code that creates the tools
+- **Concept and Design**: 0% AI - Entirely human-conceived
+- **SuperCollider Code**: 0% AI - All written manually
+- **Haskell/Tidal Code**: ~20% AI - Minimal assistance, mostly manual
+- **Documentation (README)**: ~20% AI - Some initial help, but everything was subsequently modified and corrected
+
+The architecture, logic, and implementation of Live 4 Bubbles are the result of traditional programming work without significant AI intervention.
+
+## AI Usage in Fizzy Hydra
+
+In contrast, **Fizzy Hydra** was developed with much more extensive use of "vibe coding" (AI-assisted development):
+
+- **Control Logic**: Human-conceived
+- **Implementation**: Significant AI assistance for code generation
+- **Visual Sequencing System**: Developed with Claude Code assistance
+
+As acknowledged in the [Fizzy Hydra repository](https://github.com/Xon77/FizzyHydra), AI played a substantial role in accelerating development and implementing features.
+
+## Philosophy: AI as an Upstream Assistant (When Used)
+
+When AI is used in tool development, a core principle is maintained: **AI is only used upstream in the development process, never in real-time performance**.
+
+- **Upstream**: AI may help write, optimize, and improve the code that creates the tools
 - **Performance**: The live coding performance remains a purely human gesture, with all its imperfections and spontaneity
 
-This approach preserves the authenticity of the performative gesture while benefiting from AI's capabilities for code generation, optimization, and problem-solving.
+This approach preserves the authenticity of the performative gesture.
 
 ## Tools Used
 
@@ -35,52 +56,40 @@ Goals for open source AI exploration:
 - Contribute findings back to the community
 - Maintain independence from proprietary services
 
-## Use Cases in Live 4 Bubbles Development
+## Limited AI Use Cases in Live 4 Bubbles
 
-### 1. Code Improvement and Optimization
+### 1. Minor Haskell/Tidal Code Assistance
 
-AI assists in:
-- Optimizing SuperCollider code for better performance
-- Improving Haskell/Tidal Cycles pattern definitions
-- Refactoring for clarity and maintainability
+Minimal AI assistance was used for some Haskell code, representing around 20% of the codebase. All suggestions were reviewed, tested, and often modified.
 
-### 2. Feature Development
+### 2. README Documentation
 
-New features developed with AI assistance:
+Some initial assistance with README structure and wording (~20% of content), but all text was subsequently reviewed, corrected, and rewritten to accurately reflect the project.
+
+### 3. SuperCollider Development
+
+**Zero AI assistance.** All SuperCollider code was written manually, including:
 - Multi-track control system architecture
 - Parameter management systems
 - GUI layout and interaction design
 - OSC/MIDI controller integration
 
-### 3. Pattern and Effects Database
+### 4. Concept and Design
 
-AI helps with:
-- Analyzing existing pattern structures
-- Generating variations of rhythmic and sonic patterns
-- Organizing and classifying effects (122 effects, 264 functions)
-- Creating coherent style-based variations
+**Zero AI assistance.** The entire concept, vision, and architecture of Live 4 Bubbles emerged from human creativity and experience with:
+- Live 4 Life (spatial audio system developed since 2011)
+- SuperCollider expertise accumulated over years
+- Live coding practice and community knowledge
 
-### 4. Visual System Integration (Fizzy Hydra)
+## Significant AI Use in Fizzy Hydra
 
-As mentioned in [Fizzy Hydra acknowledgements](https://github.com/Xon77/FizzyHydra), Claude Code was instrumental in developing the visual sequencing system, including:
+In contrast, **Fizzy Hydra** benefited substantially from AI assistance:
+
+As mentioned in [Fizzy Hydra acknowledgements](https://github.com/Xon77/FizzyHydra), Claude Code was instrumental in developing:
 - Hydra visual code generation
 - Sequencer control mechanisms
 - Interactive visual sequence creation
-
-### 5. Sound Sample Classification
-
-Exploring AI-assisted classification systems for:
-- Organizing sound samples by sonic characteristics (timbre, envelope, spectrum)
-- Creating intuitive navigation systems
-- Automatic tagging and categorization
-
-### 6. Documentation and Knowledge Sharing
-
-AI assists in:
-- Writing clear documentation
-- Creating tutorials and examples
-- Structuring wiki pages
-- Explaining complex concepts
+- Implementation of various algorithms
 
 ## Integration with tidal-looper
 
@@ -134,16 +143,21 @@ Challenges in using proprietary AI tools:
 
 ### Planned Explorations
 
-- **Model Training**: Fine-tuning open source models on the project's codebase
-- **Pattern Generation**: Deep exploration of AI-generated Tidal patterns
+While **Live 4 Bubbles** was developed mostly without AI, future work may explore:
+
+- **Pattern Generation**: Using AI to analyze and generate Tidal patterns
+- **Sample Classification**: AI-assisted organization of sound libraries
+- **Pattern Database Construction**: Analyzing patterns from other livecoders and transcribing classical pieces (e.g., Erik Satie's Gnossiennes and Gymnopédies)
+- **Open Source Models**: Exploring tools like Ollama for open source AI assistance
 - **Performance Tools**: Creating AI-assisted (but not AI-driven) performance aids
-- **Community Sharing**: Documenting methodologies for other artists
+
+The goal would be to experiment with AI **upstream** (for tool building and database creation) while keeping performance itself purely human.
 
 ### Research Questions
 
 - How do open source models compare to proprietary ones for live coding development?
 - What are the best practices for AI-assisted live coding tool development?
-- How can AI help bridge different domains (sound, visuals, spatial audio)?
+- How can AI help with pattern analysis and database organization without replacing human creativity?
 - What ethical considerations arise in AI-assisted artistic tool creation?
 
 ## Contribution and Sharing
