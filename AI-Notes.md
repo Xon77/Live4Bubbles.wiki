@@ -128,9 +128,8 @@ While AI is a powerful tool, the artist maintains full creative control:
 ### Balancing Efficiency and Understanding
 
 Important to:
-- Understand the code AI generates, not just copy it
+- Understand the code AI generates, not just copy or let it do it without control
 - Learn from AI's approaches and techniques
-- Build genuine expertise alongside AI assistance
 
 ### Open Source Commitment
 
