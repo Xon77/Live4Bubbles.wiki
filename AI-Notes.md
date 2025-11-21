@@ -131,13 +131,6 @@ Important to:
 - Understand the code AI generates, not just copy or let it do it without control
 - Learn from AI's approaches and techniques
 
-### Open Source Commitment
-
-Challenges in using proprietary AI tools:
-- Desire to align development tools with project values
-- Need to explore and document open source alternatives
-- Share findings with the community
-
 ## Future Directions
 
 ### Planned Explorations
