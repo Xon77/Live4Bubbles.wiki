@@ -2,30 +2,55 @@
 
 ## Overview
 
-Contrary to **Fizzy Hydra**, which was developed with significant AI assistance through "vibe coding", **Live 4 Bubbles** has made very minimal use of AI in its development. This page documents the actual role of AI in both projects and clarifies the extent of its usage.
+Contrary to **[Fizzy Hydra](https://github.com/Xon77/FizzyHydra)**, which was developed with significant AI assistance through "vibe coding", **[Live 4 Bubbles](https://github.com/Xon77/Live4Bubbles)** has made very minimal use of AI in its development. This page documents the actual role of AI in both projects and clarifies the extent of its usage.
+
+---
 
 ## Actual Usage of AI in Live 4 Bubbles
 
-**Live 4 Bubbles** development has been **primarily manual**, with minimal AI assistance:
+**[Live 4 Bubbles](https://github.com/Xon77/Live4Bubbles)** development has been **primarily manual**, with minimal AI assistance:
 
-- **Concept and Design**: 0% AI - Entirely human-conceived
-- **SuperCollider Code**: 0% AI - All written manually
-- **Haskell/Tidal Code**: ~20% AI - Minimal assistance, mostly manual
-- **Documentation (README)**: ~20% AI - Some initial help, but everything was subsequently modified and corrected
+### Concept and Design
+**0% AI - Zero AI assistance.** The entire concept, vision, and architecture of [Live 4 Bubbles](https://github.com/Xon77/Live4Bubbles) emerged from human creativity and experience with:
+- [Live 4 Life](https://github.com/Xon77/Live4Life) (spatial audio system developed since 2011)
+- SuperCollider expertise accumulated over years
+- Live coding practice and community knowledge and visionage de vidéos de Live Coding Algoraves
 
-The architecture, logic, and implementation of Live 4 Bubbles are the result of traditional programming work without significant AI intervention.
+### SuperCollider Code
+**0% AI - All written manually.** All SuperCollider code was written manually, including:
+- Multi-track control system architecture
+- Parameter management systems
+- GUI layout and interaction design
+- OSC/MIDI controller integration
+
+### Haskell/Tidal Code
+**~20% AI - Minimal assistance, mostly manual.** Minimal AI assistance was used for some Haskell code (such as update), representing around 20% of the codebase. All suggestions were reviewed, tested, and often modified.
+
+### Documentation (README)
+**~30% AI - Some help, extensively revised.** Some initial assistance with README structure and wording (~30% of content), but all text was subsequently reviewed, corrected, and rewritten to accurately reflect the project and my ideas.
+
+---
 
 ## AI Usage in Fizzy Hydra
 
-In contrast, **Fizzy Hydra** was developed with much more extensive use of "vibe coding" (AI-assisted development):
+In contrast, **[Fizzy Hydra](https://github.com/Xon77/FizzyHydra)** was developed with much more extensive use of "vibe coding" (AI-assisted development):
 
-- **Control Logic**: Human-conceived
-- **Implementation**: Significant AI assistance for code generation
-- **Visual Sequencing System**: Developed with Claude Code assistance
+### Control Logic
+**Human-conceived.** I designed the overall vision and control architecture.
 
-As acknowledged in the [Fizzy Hydra repository](https://github.com/Xon77/FizzyHydra), AI played a substantial role in accelerating development and implementing features.
+### Implementation
+**Significant AI assistance for code generation.** As acknowledged in the [Fizzy Hydra repository](https://github.com/Xon77/FizzyHydra), Claude Code was instrumental in developing:
+- Hydra visual code generation
+- Sequencer control mechanisms
+- Interactive visual sequence creation
+- Implementation of various algorithms
 
-## Philosophy: AI as an Upstream Assistant (When Used)
+### Visual Sequencing System
+**Developed with Claude Code assistance.** AI played a substantial role in accelerating development and implementing features.
+
+---
+
+## Current Philosophy: AI as an Upstream Assistant (When Used)
 
 When AI is used in tool development, a core principle is maintained: **AI is only used upstream in the development process, never in real-time performance**.
 
@@ -34,87 +59,23 @@ When AI is used in tool development, a core principle is maintained: **AI is onl
 
 This approach preserves the authenticity of the performative gesture.
 
+---
+
 ## Tools Used
+
+I used [ChatGPT](https://chatgpt.com/), Claude on the web, as well as [Ollama](https://ollama.ai/). I have not yet tried [Gemini](https://gemini.google.com/) or the agentic version of [OpenAI Codex](https://openai.com/index/openai-codex/). Better results appeared as soon as I used [Claude Code](https://github.com/anthropics/claude-code), which allowed it to consider and act on the entire codebase more easily.
 
 ### Claude Code (Anthropic)
 
-**Claude Code** has been the primary AI assistant used in developing Live 4 Bubbles and Fizzy Hydra. It has proven particularly effective for:
+**[Claude Code](https://github.com/anthropics/claude-code)** has been the primary AI assistant used in developing [Fizzy Hydra](https://github.com/Xon77/FizzyHydra). It has proven particularly effective for:
 
 - **Code generation**: Creating new features and functions
-- **Optimization**: Improving algorithm efficiency
 - **Debugging**: Identifying and fixing bugs
 - **Documentation**: Helping structure and write documentation
 - **Refactoring**: Restructuring code for better maintainability
+- **Optimization**: Improving algorithm efficiency, but **only when verified with real performance tests**
 
-### Future Exploration: Open Source Models via Ollama
-
-In alignment with the project's open source philosophy (CC BY-NC-SA 4.0), there is a strong interest in exploring **open source AI models** through tools like [Ollama](https://ollama.ai/).
-
-Goals for open source AI exploration:
-- Compare performance with proprietary models like Claude
-- Ensure the entire development pipeline can remain open source
-- Contribute findings back to the community
-- Maintain independence from proprietary services
-
-## Limited AI Use Cases in Live 4 Bubbles
-
-### 1. Minor Haskell/Tidal Code Assistance
-
-Minimal AI assistance was used for some Haskell code, representing around 20% of the codebase. All suggestions were reviewed, tested, and often modified.
-
-### 2. README Documentation
-
-Some initial assistance with README structure and wording (~20% of content), but all text was subsequently reviewed, corrected, and rewritten to accurately reflect the project.
-
-### 3. SuperCollider Development
-
-**Zero AI assistance.** All SuperCollider code was written manually, including:
-- Multi-track control system architecture
-- Parameter management systems
-- GUI layout and interaction design
-- OSC/MIDI controller integration
-
-### 4. Concept and Design
-
-**Zero AI assistance.** The entire concept, vision, and architecture of Live 4 Bubbles emerged from human creativity and experience with:
-- Live 4 Life (spatial audio system developed since 2011)
-- SuperCollider expertise accumulated over years
-- Live coding practice and community knowledge
-
-## Significant AI Use in Fizzy Hydra
-
-In contrast, **Fizzy Hydra** benefited substantially from AI assistance:
-
-As mentioned in [Fizzy Hydra acknowledgements](https://github.com/Xon77/FizzyHydra), Claude Code was instrumental in developing:
-- Hydra visual code generation
-- Sequencer control mechanisms
-- Interactive visual sequence creation
-- Implementation of various algorithms
-
-## Integration with tidal-looper
-
-The project is exploring integration with [tidal-looper](https://github.com/thgrund/tidal-looper) to capture and loop sounds in real-time, adding a "living" dimension where environmental sounds and voice become performance material. AI could help analyze these captures to suggest appropriate treatments.
-
-## Experimental Approaches
-
-### Pattern Database Construction
-
-Experimenting with:
-- Analyzing pattern databases from other livecoders available online
-- Transcribing classical pieces (e.g., Erik Satie's Gnossiennes and Gymnopédies) into Tidal patterns
-- Using AI to reconstruct and analyze these patterns
-- Generating stylistically coherent new patterns
-
-### Vibe Coding Workflow
-
-The typical "vibe coding" workflow:
-1. **Conceptualize** the desired feature or improvement
-2. **Dialogue** with AI to explore implementation approaches
-3. **Generate** initial code with AI assistance
-4. **Test** and evaluate the generated code
-5. **Refine** through iterative feedback with AI
-6. **Integrate** the finalized code into the project
-7. **Document** the process and results
+---
 
 ## Challenges and Considerations
 
@@ -125,22 +86,38 @@ While AI is a powerful tool, the artist maintains full creative control:
 - Artistic decisions remain human-driven
 - The performance itself is never AI-generated
 
+### False Optimizations and Loss of Control
+
+There were significant negative points with AI-assisted development:
+
+Many optimization proposals were not actual optimizations and were in fact harmful. AI models base their suggestions on averages or outdated/inaccurate databases. It was only when I verified the so-called optimizations with real performance tests in the browser that I realized I needed to revert changes. At times, I lost control and it generated a lot of code that became difficult to manage.
+
 ### Balancing Efficiency and Understanding
 
-Important to:
-- Understand the code AI generates, not just copy or let it do it without control
-- Learn from AI's approaches and techniques
+Important principles to follow:
+
+- **Understand the code AI generates**, don't just copy or let it work without control. AI models are very verbose and redundant, which is why it's crucial to always verify in small steps.
+- **Learn from AI's approaches and techniques** while being always precise and restricting it to small tasks. Carefully circumscribe its scope of action to avoid hallucinations.
+
+---
 
 ## Future Directions
 
 ### Planned Explorations
 
-While **Live 4 Bubbles** was developed mostly without AI, future work may explore:
+While **[Live 4 Bubbles](https://github.com/Xon77/Live4Bubbles)** was developed mostly without AI, future work may explore:
 
-- **Pattern Generation**: Using AI to analyze and generate Tidal patterns
+- **Pattern Generation and Database Construction**: Using AI to analyze and generate Tidal patterns, including:
+  - Analyzing pattern databases from other livecoders available online
+  - Transcribing classical pieces (e.g., Erik Satie's Gnossiennes and Gymnopédies) into Tidal patterns
+  - Using AI to reconstruct and analyze these patterns
+  - Generating stylistically coherent new patterns
 - **Sample Classification**: AI-assisted organization of sound libraries
-- **Pattern Database Construction**: Analyzing patterns from other livecoders and transcribing classical pieces (e.g., Erik Satie's Gnossiennes and Gymnopédies)
-- **Open Source Models**: Exploring tools like Ollama for open source AI assistance
+- **Open Source Models**: In alignment with the project's open source philosophy (CC BY-NC-SA 4.0), exploring open source AI models through tools like [Ollama](https://ollama.ai/) to:
+  - Compare performance with proprietary models like Claude
+  - Ensure the entire development pipeline can remain open source
+  - Contribute findings back to the community
+  - Maintain independence from proprietary services
 - **Performance Tools**: Creating AI-assisted (but not AI-driven) performance aids
 
 The goal would be to experiment with AI **upstream** (for tool building and database creation) while keeping performance itself purely human.
@@ -150,4 +127,5 @@ The goal would be to experiment with AI **upstream** (for tool building and data
 - How do open source models compare to proprietary ones for live coding development?
 - What are the best practices for AI-assisted live coding tool development?
 - How can AI help with pattern analysis and database organization without replacing human creativity?
-- What ethical considerations arise in AI-assisted artistic tool creation?
+- What **ethical** considerations arise in AI-assisted artistic tool creation?
+- **Ecological** considerations: As mentioned by artist friend Julien Dajez, it would be interesting to measure the amount of energy used in AI utilization, which remains considerable. This highlights the necessity of using small, curated local databases.
