@@ -29,7 +29,9 @@ Contrary to **[Fizzy Hydra](https://github.com/Xon77/FizzyHydra)**, which was de
 Sometimes AI never managed to help me to set up a function, despite the time spent debugging with it. Fortunately, the answer sometimes came from a human being. For instance, a question unresolved for weeks with AI was finally solved by a human, here thanks to [Alex McLean](https://slab.org/) on the [Tidal Cycles forum](https://club.tidalcycles.org/t/using-dynamic-values-inside-within-or-whent/5501), by chance.
 
 ### Documentation (README)
-**~30% AI - Some help, extensively revised.** Some initial assistance with README structure and wording (~30% of content), but all text was subsequently reviewed, corrected, and rewritten to accurately reflect the project and my ideas. For example, I generated the workshop GIF with AI by selecting and ordering a series of images with 2 interpolations between them, and adjusting the background and framing.
+**~30% AI - Some help, extensively revised.** As can be seen through the abundant use of emojis throughout the documentation, which AI seems to love so much..., I used AI assistance. However, I adjusted and reduced the emojis as much as I could. Some assistance with README structure and wording (~30% of content), but all text was subsequently reviewed, corrected, and rewritten to accurately reflect the project and my ideas.
+
+For example, I generated the [workshop GIF](https://github.com/Xon77/Live4Bubbles/blob/main/Images/atelier_photos.gif) with AI by selecting and ordering a series of images with 2 interpolations between them, and adjusting the background and framing.
 
 ---
 
