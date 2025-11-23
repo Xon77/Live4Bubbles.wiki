@@ -59,7 +59,11 @@ When AI is used in tool development, a core principle is maintained: **AI is onl
 - **Upstream**: AI may help write, optimize, and improve the code that creates the tools,
 - **Performance**: The live coding performance remains a purely human gesture, with all its imperfections and spontaneity.
 
-This approach preserves the authenticity of the performative gesture.
+This approach preserves the "authenticity" of the performative gesture.
+
+It's important to remember that current AI LLMs are fundamentally word-guessing machines. As [Timnit Gebru](https://en.wikipedia.org/wiki/Timnit_Gebru) aptly described, they are ["stochastic parrots"](https://en.wikipedia.org/wiki/Stochastic_parrot) - they generate text based on statistical patterns rather than true understanding. This limitation must be kept in mind when using AI as a development assistant.
+
+I view current AI as a tool to help me to achieve my creative and performance goals. It is neither inherently good nor bad - these are human concepts. Like any tool, it embodies both potentials simultaneously. Like nuclear energy, which can both generate power and destroy, everything depends on how humans choose to use it. And humans themselves are both good and bad at once.
 
 ---
 
