@@ -63,7 +63,7 @@ This approach preserves the authenticity of the performative gesture.
 
 ---
 
-## Tools Used
+## IA Tools Used
 
 I used [ChatGPT](https://chatgpt.com/), Claude on the web, as well as [Ollama](https://ollama.ai/). I have not yet tried [Gemini](https://gemini.google.com/) or the agentic version of [OpenAI Codex](https://openai.com/index/openai-codex/). Better results appeared as soon as I used [Claude Code](https://github.com/anthropics/claude-code), which allowed it to consider and act on the entire codebase more easily.
 
@@ -77,6 +77,12 @@ I used [ChatGPT](https://chatgpt.com/), Claude on the web, as well as [Ollama](h
 - **Refactoring**: Restructuring code for better maintainability,
 - **Optimization**: Improving algorithm efficiency, but **only when verified with real performance tests**.
 
+### False Optimizations and Loss of Control
+
+However, there were significant negative points with AI-assisted development:
+
+Many optimization proposals were not actual optimizations and were in fact harmful. AI models base their suggestions on averages or outdated/inaccurate databases. It was only when I verified the so-called optimizations with real performance tests in the browser that I realized I needed to revert changes. At times, I lost control and it generated a lot of code that became difficult to manage.
+
 ---
 
 ## Challenges and Considerations
@@ -84,15 +90,9 @@ I used [ChatGPT](https://chatgpt.com/), Claude on the web, as well as [Ollama](h
 ### Maintaining Artistic Control
 
 While AI is a powerful tool, the artist maintains full creative control:
-- All AI-generated code is reviewed and modified,
+- All AI-generated code should be reviewed and modified,
 - Artistic decisions remain human-driven,
 - The performance itself is never AI-generated.
-
-### False Optimizations and Loss of Control
-
-There were significant negative points with AI-assisted development:
-
-Many optimization proposals were not actual optimizations and were in fact harmful. AI models base their suggestions on averages or outdated/inaccurate databases. It was only when I verified the so-called optimizations with real performance tests in the browser that I realized I needed to revert changes. At times, I lost control and it generated a lot of code that became difficult to manage.
 
 ### Balancing Efficiency and Understanding
 
