@@ -24,10 +24,12 @@ Contrary to **[Fizzy Hydra](https://github.com/Xon77/FizzyHydra)**, which was de
 - OSC/MIDI controller integration
 
 ### Haskell/Tidal Code
-**~20% AI - Minimal assistance, mostly manual.** Minimal AI assistance was used for some Haskell code (such as update), representing around 20% of the codebase. All suggestions were reviewed, tested, and often modified.
+**~30% AI - Minimal assistance, mostly manual.** Minimal AI assistance was used for some Haskell code (such as help for some functions, code indentation and organization, updates), representing around 30% of the codebase. All suggestions were reviewed, tested, and always modified, refined or corrected.
+
+Sometimes AI never managed to help me to set up a function, despite the time spent debugging with it. Fortunately, the answer sometimes came from a human being. For instance, a question unresolved for weeks with AI was finally solved by a human, here thanks to [Alex McLean](https://slab.org/) on the [Tidal Cycles forum](https://club.tidalcycles.org/t/using-dynamic-values-inside-within-or-whent/5501), by chance.
 
 ### Documentation (README)
-**~30% AI - Some help, extensively revised.** Some initial assistance with README structure and wording (~30% of content), but all text was subsequently reviewed, corrected, and rewritten to accurately reflect the project and my ideas.
+**~30% AI - Some help, extensively revised.** Some initial assistance with README structure and wording (~30% of content), but all text was subsequently reviewed, corrected, and rewritten to accurately reflect the project and my ideas. For example, I generated the workshop GIF with AI by selecting and ordering a series of images with 2 interpolations between them, and adjusting the background and framing.
 
 ---
 
@@ -67,7 +69,7 @@ I used [ChatGPT](https://chatgpt.com/), Claude on the web, as well as [Ollama](h
 
 ### Claude Code (Anthropic)
 
-**[Claude Code](https://github.com/anthropics/claude-code)** has been the primary AI assistant used in developing [Fizzy Hydra](https://github.com/Xon77/FizzyHydra). It has proven particularly effective for:
+[Claude Code](https://github.com/anthropics/claude-code) has been the primary AI assistant used in developing [Fizzy Hydra](https://github.com/Xon77/FizzyHydra). It has proven particularly effective for:
 
 - **Code generation**: Creating new features and functions
 - **Debugging**: Identifying and fixing bugs
