@@ -12,16 +12,16 @@ Contrary to **[Fizzy Hydra](https://github.com/Xon77/FizzyHydra)**, which was de
 
 ### Concept and Design
 **0% AI - Zero AI assistance.** The entire concept, vision, and architecture of [Live 4 Bubbles](https://github.com/Xon77/Live4Bubbles) emerged from human creativity and experience with:
-- [Live 4 Life](https://github.com/Xon77/Live4Life) (spatial audio system developed since 2011)
-- SuperCollider expertise accumulated over years
-- Live coding practice and community knowledge and visionage de vidéos de Live Coding Algoraves
+- [Live 4 Life](https://github.com/Xon77/Live4Life) (spatial audio system developed since 2011),
+- SuperCollider expertise accumulated over years,
+- Live coding practice and community knowledge and visionage de vidéos de Live Coding Algoraves.
 
 ### SuperCollider Code
 **0% AI - All written manually.** All SuperCollider code was written manually, including:
-- Multi-track control system architecture
-- Parameter management systems
-- GUI layout and interaction design
-- OSC/MIDI controller integration
+- Multi-track control system architecture,
+- Parameter management systems,
+- GUI layout and interaction design,
+- OSC/MIDI controller integration.
 
 ### Haskell/Tidal Code
 **~30% AI - Minimal assistance, mostly manual.** Minimal AI assistance was used for some Haskell code (such as help for some functions, code indentation and organization, updates), representing around 30% of the codebase. All suggestions were reviewed, tested, and always modified, refined or corrected.
@@ -42,10 +42,10 @@ In contrast, **[Fizzy Hydra](https://github.com/Xon77/FizzyHydra)** was develope
 
 ### Implementation
 **Significant AI assistance for code generation.** As acknowledged in the [Fizzy Hydra repository](https://github.com/Xon77/FizzyHydra), Claude Code was instrumental in developing:
-- Hydra visual code generation
-- Sequencer control mechanisms
-- Interactive visual sequence creation
-- Implementation of various algorithms
+- Hydra visual code generation,
+- Sequencer control mechanisms,
+- Interactive visual sequence creation,
+- Implementation of various algorithms.
 
 ### Visual Sequencing System
 **Developed with Claude Code assistance.** AI played a substantial role in accelerating development and implementing features.
@@ -71,11 +71,11 @@ I used [ChatGPT](https://chatgpt.com/), Claude on the web, as well as [Ollama](h
 
 [Claude Code](https://github.com/anthropics/claude-code) has been the primary AI assistant used in developing [Fizzy Hydra](https://github.com/Xon77/FizzyHydra). It has proven particularly effective for:
 
-- **Code generation**: Creating new features and functions
-- **Debugging**: Identifying and fixing bugs
-- **Documentation**: Helping structure and write documentation
-- **Refactoring**: Restructuring code for better maintainability
-- **Optimization**: Improving algorithm efficiency, but **only when verified with real performance tests**
+- **Code generation**: Creating new features and functions,
+- **Debugging**: Identifying and fixing bugs,
+- **Documentation**: Helping structure and write documentation,
+- **Refactoring**: Restructuring code for better maintainability,
+- **Optimization**: Improving algorithm efficiency, but **only when verified with real performance tests**.
 
 ---
 
@@ -84,9 +84,9 @@ I used [ChatGPT](https://chatgpt.com/), Claude on the web, as well as [Ollama](h
 ### Maintaining Artistic Control
 
 While AI is a powerful tool, the artist maintains full creative control:
-- All AI-generated code is reviewed and modified
-- Artistic decisions remain human-driven
-- The performance itself is never AI-generated
+- All AI-generated code is reviewed and modified,
+- Artistic decisions remain human-driven,
+- The performance itself is never AI-generated.
 
 ### False Optimizations and Loss of Control
 
@@ -110,17 +110,17 @@ Important principles to follow:
 While **[Live 4 Bubbles](https://github.com/Xon77/Live4Bubbles)** was developed mostly without AI, future work may explore:
 
 - **Pattern Generation and Database Construction**: Using AI to analyze and generate Tidal patterns, including:
-  - Analyzing pattern databases from other livecoders available online
-  - Transcribing classical pieces (e.g., Erik Satie's Gnossiennes and Gymnopédies) into Tidal patterns
-  - Using AI to reconstruct and analyze these patterns
-  - Generating stylistically coherent new patterns
-- **Sample Classification**: AI-assisted organization of sound libraries
+  - Analyzing pattern databases from other livecoders available online,
+  - Transcribing classical pieces (e.g., Erik Satie's Gnossiennes and Gymnopédies) into Tidal patterns,
+  - Using AI to reconstruct and analyze these patterns,
+  - Generating stylistically coherent new patterns.
+- **Sample Classification**: AI-assisted organization of sound libraries.
 - **Open Source Models**: In alignment with the project's open source philosophy (CC BY-NC-SA 4.0), exploring open source AI models through tools like [Ollama](https://ollama.ai/) to:
-  - Compare performance with proprietary models like Claude
-  - Ensure the entire development pipeline can remain open source
-  - Contribute findings back to the community
-  - Maintain independence from proprietary services
-- **Performance Tools**: Creating AI-assisted (but not AI-driven) performance aids
+  - Compare performance with proprietary models like Claude,
+  - Ensure the entire development pipeline can remain open source,
+  - Contribute findings back to the community,
+  - Maintain independence from proprietary services.
+- **Performance Tools**: Creating AI-assisted (but not AI-driven) performance aids.
 
 The goal would be to experiment with AI **upstream** (for tool building and database creation) while keeping performance itself purely human.
 
