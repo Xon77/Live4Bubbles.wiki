@@ -56,8 +56,8 @@ In contrast, **[Fizzy Hydra](https://github.com/Xon77/FizzyHydra)** was develope
 
 When AI is used in tool development, a core principle is maintained: **AI is only used upstream in the development process, never in real-time performance**.
 
-- **Upstream**: AI may help write, optimize, and improve the code that creates the tools
-- **Performance**: The live coding performance remains a purely human gesture, with all its imperfections and spontaneity
+- **Upstream**: AI may help write, optimize, and improve the code that creates the tools,
+- **Performance**: The live coding performance remains a purely human gesture, with all its imperfections and spontaneity.
 
 This approach preserves the authenticity of the performative gesture.
 
